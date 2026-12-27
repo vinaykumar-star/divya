@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#121d20" />
+    <title>DIVYA — The Five Divine Trials</title>
+    <link rel="icon" href="/lotus.svg" />
+    <meta
+      name="description"
+      content="A third-person parkour and puzzle adventure. Guide Arjun through five mountain temples and rekindle Devagiri’s ceremonial flame."
+    />
+  </head>
+  <body>
+    <canvas
+      id="world"
+      tabindex="0"
+      aria-label="Devagiri, the sacred mountain"
+    ></canvas>
+    <div id="shade"></div>
+    <section id="hud" hidden>
+      <div id="objective"></div>
+      <div id="gifts"></div>
+      <div id="prompt"></div>
+      <div id="timer"></div>
+    </section>
+    <main id="overlay">
+      <div class="loading">
+        <img src="/lotus.svg" width="74" alt="" />
+        <h2>DIVYA</h2>
+        <p id="loading">Opening the mountain pass…</p>
+      </div>
+    </main>
+    <div role="status" id="toast"></div>
+    <input id="upload" type="file" accept="application/json" hidden />
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
