@@ -128,8 +128,9 @@ export function save(p: Save, immediate = false) {
   p.updated = Date.now();
   write(id, p);
   clearTimeout(timer);
-  if (immediate) send(p);
-  else timer = window.setTimeout(() => send(p), 1200);
+  const snapshot = structuredClone(p);
+  if (immediate) send(snapshot);
+  else timer = window.setTimeout(() => send(snapshot), 1200);
 }
 export async function erase() {
   clearTimeout(timer);

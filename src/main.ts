@@ -212,8 +212,8 @@ function checkpoint(now = false) {
     falls: s.falls,
     ms: Math.round(p.ms),
   });
-  slot = p;
-  save(p, now);
+  slot = structuredClone(p);
+  save(slot, now);
 }
 function resize() {
   if (!engine) return;
@@ -860,7 +860,6 @@ async function boot() {
   $("loading").textContent = "Loading the court, Arjun and the temple bells…";
   w = new World(engine, s, quality);
   await w.load();
-  w.scene.render();
   menu();
   engine.runRenderLoop(frame);
   if (!slot && !import.meta.env.DEV)
@@ -891,6 +890,10 @@ async function boot() {
     });
 }
 boot().catch((e) => {
+  if (!location.search.includes("webgl") && "gpu" in navigator) {
+    location.replace("/?webgl");
+    return;
+  }
   console.error(e);
   $("overlay").innerHTML = panel(
     "Unable to open Devagiri",

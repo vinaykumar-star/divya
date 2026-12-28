@@ -2,13 +2,20 @@
 
 # DIVYA · The Five Divine Trials
 
+## [▶ Play DIVYA in your browser](https://divya-five-trials-8oqz.onrender.com/?webgl)
+
+**[Automatic graphics](https://divya-five-trials-8oqz.onrender.com/) · [Test report](docs/QA.md)**  
+On the free host, let the Render wake-up page finish. Choose **Begin Journey** once the temple appears.
+
+![Saved journeys and victories](https://divya-five-trials-8oqz.onrender.com/api/trials.svg)
+
 **A third-person puzzle adventure through the mountain temples of Devagiri**
 
 ![Last change](https://img.shields.io/github/last-commit/vinaykumar-star/divya?style=flat-square&color=bd843b)
 ![Repository size](https://img.shields.io/github/repo-size/vinaykumar-star/divya?style=flat-square&color=296862)
 ![Open issues](https://img.shields.io/github/issues/vinaykumar-star/divya?style=flat-square&color=bd843b)
 
-![DIVYA menu over the mountain temple](docs/title.jpg)
+[![DIVYA menu over the mountain temple](docs/title.jpg)](https://divya-five-trials-8oqz.onrender.com/?webgl)
 
 </div>
 

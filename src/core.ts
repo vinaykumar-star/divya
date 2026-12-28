@@ -7,6 +7,7 @@ export async function create(
     try {
       const { WebGPUEngine } =
         await import("@babylonjs/core/Engines/webgpuEngine");
+      await import("@babylonjs/core/Engines/WebGPU/Extensions/index");
       if (await WebGPUEngine.IsSupportedAsync) {
         const gpu = new WebGPUEngine(canvas, { antialias: true });
         const opts = (key: string) => ({
